@@ -1,4 +1,6 @@
 # Federated Learning
+http://ichatz.me/Site/FederatedLearningFromTheoryToPracticeToAdvancedTopics
+
 
 manera de entrenar llms con datasets limitados con reglas estrictas
 
