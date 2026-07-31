@@ -1,5 +1,3 @@
-http://ichatz.me/Site/FederatedLearningFromTheoryToPracticeToAdvancedTopics
-
 # Lecture 01
 ## centralized learning 
 - all data gather in one place
