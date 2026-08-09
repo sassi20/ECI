@@ -8,9 +8,9 @@ This repository contains my notes, materials, and resources from the courses I a
 
 ### 2026
 
-* [Introduction to Decentralized Finance](./Introduction-Decentralized-Finance)
 * [Federated Learning: From Theory to Practice](Federated-Learning)
 * [Exploiting and securing communication on the Internet](./Exploiting-securing-communication-Internet)
+* [Introduction to Decentralized Finance](./Introduction-Decentralized-Finance)
 
 ### 2025
 
