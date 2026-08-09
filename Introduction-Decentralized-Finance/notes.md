@@ -43,18 +43,3 @@ relies on algorithms rules instead of social rules to create trust
     - security 
     - scalability
 
-# MIRAR PARTE CRIPTOGRAFIA / HASH FUNCTION
-
-
-
-
-
-
-
-
-
-
-
-
-
-money is not about owning is about spending 
